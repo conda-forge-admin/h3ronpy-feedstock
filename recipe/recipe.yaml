@@ -12,9 +12,13 @@ source:
   sha256: d31d41e91191ff4652e6d9d61939eebfaec0b0dccd89c71ac52f2ca8d9a1e6c5
 
 build:
+  skip:
+    - is_abi3 and not is_python_min
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
     - ${{ PYTHON }} -m pip install ./h3ronpy -vv
+  python:
+    version_independent: ${{ is_abi3 }}
   number: 1
 
 requirements:
@@ -41,13 +45,15 @@ requirements:
     - pyarrow >=15
     - polars >=1
 
-test:
-  imports:
-    - h3ronpy
-  commands:
-    - pip check
-  requires:
-    - pip
+tests:
+  - python:
+      python_version:
+        - if: is_abi3
+          then: ${{ python_min }}.*
+        - "*"
+      imports:
+        - h3ronpy
+      pip_check: true
 
 about:
   home: https://github.com/nmandery/h3ronpy

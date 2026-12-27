@@ -40,7 +40,7 @@ requirements:
     - python
     - arro3-core >=0.4
     - numpy >=2.0
-  run_constrained:
+  run_constraints:
     - geopandas >=1
     - pyarrow >=15
     - polars >=1

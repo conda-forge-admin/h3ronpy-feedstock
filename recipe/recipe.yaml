@@ -56,14 +56,14 @@ tests:
       pip_check: true
 
 about:
-  home: https://github.com/nmandery/h3ronpy
+  homepage: https://github.com/nmandery/h3ronpy
   summary: Data science toolkit for the H3 geospatial grid.
   license: MIT
   license_file:
     - THIRDPARTY.yml
     - LICENSE.txt
-  doc_url: https://h3ronpy.readthedocs.io/en/latest
-  dev_url: https://github.com/nmandery/h3ronpy
+  documentation: https://h3ronpy.readthedocs.io/en/latest
+  repository: https://github.com/nmandery/h3ronpy
 
 extra:
   recipe-maintainers:

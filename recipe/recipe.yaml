@@ -8,7 +8,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://github.com/nmandery/h3ronpy/archive/refs/tags/v{{ version }}.tar.gz
+  url: https://github.com/nmandery/h3ronpy/archive/refs/tags/v${{ version }}.tar.gz
   sha256: d31d41e91191ff4652e6d9d61939eebfaec0b0dccd89c71ac52f2ca8d9a1e6c5
 
 build:

@@ -19,7 +19,7 @@ build:
     - ${{ PYTHON }} -m pip install ./h3ronpy -vv
   python:
     version_independent: ${{ is_abi3 }}
-  number: 1
+  number: 2
 
 requirements:
   build:
